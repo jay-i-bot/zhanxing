@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root,
+  .dark {
+    /* ─── 背景层级（从深到浅） ─── */
+    --background:  30 35% 6%;     /* #150F0A */
+    --foreground:  35 55% 90%;    /* #F4E8D7 */
+
+    --card:        30 28% 9%;     /* #1D1711 */
+    --card-foreground: 35 55% 90%;
+
+    --popover:     30 26% 11%;    /* #231B12 */
+    --popover-foreground: 35 55% 90%;
+
+    --primary:     33 55% 50%;    /* #C68639 */
+    --primary-foreground: 30 35% 6%;
+
+    --secondary:   30 26% 11%;    /* #231B12 */
+    --secondary-foreground: 30 25% 68%; /* #C9AD96 */
+
+    --muted:       30 28% 9%;     /* #1D1711 */
+    --muted-foreground: 30 18% 52%; /* #9B856F */
+
+    --accent:      30 26% 11%;    /* #231B12 */
+    --accent-foreground: 35 55% 90%;
+
+    --destructive: 15 58% 27%;    /* #6E2A1A */
+    --destructive-foreground: 35 55% 90%;
+
+    --border:      30 28% 14%;    /* #2C2015 */
+    --input:       30 28% 14%;    /* #2C2015 */
+    --ring:        33 55% 50%;    /* #C68639 */
+
+    --radius: 0.75rem;
+  }
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
